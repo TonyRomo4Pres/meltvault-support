@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MeltVault Support</title>
+    <meta
+      name="description"
+      content="Support for MeltVault, a private offline coin and bullion stack tracker for iPhone and iPad."
+    />
+    <style>
+      :root {
+        --obsidian: #0b101b;
+        --card: #131b2b;
+        --gold: #c9a227;
+        --platinum: #cbd5e1;
+        --silver: #94a3b8;
+        --text: #f8fafc;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: var(--obsidian);
+        color: var(--text);
+        line-height: 1.55;
+      }
+      header, main, footer { max-width: 840px; margin: 0 auto; padding: 24px; }
+      header { padding-top: 48px; }
+      .mark {
+        width: 72px;
+        height: 72px;
+        border-radius: 18px;
+        background: linear-gradient(145deg, #1a2436, #0b101b);
+        border: 2px solid var(--gold);
+        display: grid;
+        place-items: center;
+        color: var(--gold);
+        font-weight: 700;
+        letter-spacing: 0.04em;
+      }
+      h1 { color: var(--gold); margin: 16px 0 8px; }
+      h2 { color: var(--platinum); margin-top: 32px; }
+      a { color: var(--gold); }
+      .card {
+        background: var(--card);
+        border: 1px solid #243044;
+        border-radius: 16px;
+        padding: 20px;
+        margin: 16px 0;
+      }
+      .muted { color: var(--silver); }
+      nav a { margin-right: 16px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="mark">MV</div>
+      <h1>MeltVault Support</h1>
+      <p class="muted">Private, offline coin and bullion stack tracker for iPhone and iPad. $4.99 paid upfront. No account required.</p>
+      <nav>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="mailto:mwhollingsworth1@gmail.com">Email support</a>
+      </nav>
+    </header>
+    <main>
+      <section class="card">
+        <h2>What MeltVault does</h2>
+        <p>
+          MeltVault keeps your precious-metals holdings on your device, calculates live melt value from gold, silver,
+          platinum, and palladium spot prices, and works as a coin-show calculator when you are standing at a local shop.
+        </p>
+        <ul>
+          <li>Vault totals, metal allocation, and searchable holdings</li>
+          <li>Verified offline catalog of 98 coins, bars, and rounds</li>
+          <li>Melt Calc bag with junk-silver face value and dealer buy-back %</li>
+          <li>PDF insurance inventory, CSV export, and JSON backup/restore</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>Offline use</h2>
+        <p>
+          Holdings, photos, notes, and backups stay on the device. Live spot prices refresh from a public no-key feed when
+          the phone is online. If the feed is unreachable, MeltVault keeps using the last cached prices or your manual
+          override so the vault still opens.
+        </p>
+      </section>
+      <section class="card">
+        <h2>Backup before you change phones</h2>
+        <p>
+          Open Export, create a JSON backup, and save it somewhere you control. Restore validates the file before it
+          replaces the vault. Photos are stored in the app document directory; a JSON backup records holding details, and
+          photos remain on the original device unless you copy them separately.
+        </p>
+      </section>
+      <section class="card">
+        <h2>Face ID lock</h2>
+        <p>
+          Vault lock is optional. If Face ID or Touch ID is unavailable, iOS can fall back to the device passcode. MeltVault
+          never sends biometric data off the device.
+        </p>
+      </section>
+      <section class="card">
+        <h2>Not financial or appraisal advice</h2>
+        <p>
+          Melt values are informational estimates based on spot prices and published metal content. Dealer bids, premiums,
+          taxes, and collector values can differ. MeltVault is not a dealer, advisor, or appraisal service.
+        </p>
+      </section>
+      <section class="card">
+        <h2>Contact</h2>
+        <p>
+          For support questions, email <a href="mailto:mwhollingsworth1@gmail.com">mwhollingsworth1@gmail.com</a>. Include the app
+          version and a short description of the issue. Do not send photos of holdings unless you choose to.
+        </p>
+      </section>
+    </main>
+    <footer class="muted">© 2026 MeltVault. All holdings stay on your device.</footer>
+  </body>
+</html>
